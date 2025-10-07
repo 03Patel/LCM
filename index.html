@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LCM Treasure Hunt — Learn LCM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap" role="application" aria-label="LCM Treasure Hunt">
+    <header class="top">
+      <div class="logo">
+        <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden><path fill="#2b6cb0" d="M12 2L2 7v6c0 5 4 9 10 9s10-4 10-9V7L12 2z"/></svg>
+        <div>
+          <h1>LCM Treasure Hunt</h1>
+          <p class="sub">Find the Least Common Multiple — Grades 4–7</p>
+        </div>
+      </div>
+      <div class="status">
+        <div class="pill">Score: <strong id="score">0</strong></div>
+        <div class="pill">Level: <strong id="level">1</strong></div>
+        <div class="pill">Attempts: <strong id="attempts">3</strong></div>
+      </div>
+    </header>
+
+    <section class="game">
+      <div class="left">
+        <div class="card question-card">
+          <div class="question-top">Find the LCM of</div>
+          <div class="numbers">
+            <div class="num">
+              <div class="label">Number A</div>
+              <div id="numA" class="value">6</div>
+            </div>
+            <div class="times">×</div>
+            <div class="num">
+              <div class="label">Number B</div>
+              <div id="numB" class="value">8</div>
+            </div>
+          </div>
+
+          
+          <div id="hint" class="hint" aria-live="polite"></div>
+          <div id="multiples" class="multiples" aria-live="polite"></div>
+
+          <!-- Interactive LCM Step-by-Step -->
+          <div class="interactive-lcm">
+            <h3>Step-by-Step LCM Learning</h3>
+            <div class="step-box" id="stepA"></div>
+            <div class="step-box" id="stepB"></div>
+            <div class="step-box" id="stepMapping"></div>
+            <div class="step-result">
+              <strong>LCM:</strong> <span id="stepLCM">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="nextBtn" class="btn soft"> Next</button>
+       
+          <!-- <label class="small">Difficulty
+            <select id="difficulty">
+              <option value="1">1 — Easy</option>
+              <option value="2">2 — Medium</option>
+              <option value="3">3 — Hard</option>
+            </select>
+          </label> -->
+        </div>
+      </div>
+
+      <aside class="side card">
+        <div class="side-title">How to play</div>
+        <p>Pick the least common multiple of the two numbers. Correct opens the treasure and gives you coins. Wrong shows helpful multiples so you learn.</p>
+
+        <div class="save">
+          <input id="name" placeholder="Enter name to save score (optional)" />
+          <button id="saveScore" class="btn">Save Score</button>
+          <div id="saveResult" class="small muted"></div>
+        </div>
+
+        <div class="progress">
+          <div class="progress-title">Progress</div>
+          <div class="progress-bar"><div id="progressInner"></div></div>
+          <div class="muted small">Answer correctly to level up. Higher levels → bigger numbers.</div>
+        </div>
+      </aside>
+    </section>
+
+    <div id="confetti" class="confetti" aria-hidden></div>
+    <footer class="foot"><small>Built for classroom use • Drop into XAMPP/WAMP/LAMP</small></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
